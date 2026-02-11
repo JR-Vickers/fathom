@@ -186,7 +186,7 @@ Decided during the second design session (2026-02-11). These supersede the specu
 Each milestone produces something visible and testable. Designed to be tackled as individual sessions.
 
 1. **Project scaffolding** — Directory structure, package.json, Vite config, Python env ✅
-2. **Static 3D scene** — Three.js scene with WASD navigation, camera controls. No data, just get the engine running.
+2. **Static 3D scene** — Three.js scene with WASD navigation, camera controls. No data, just get the engine running. ✅
 3. **Embedding pipeline** — Process a few test notes through OpenAI embeddings → UMAP → 3D coordinates JSON.
 4. **Load and render nodes** — Read pipeline output, render seed nodes as objects in the 3D scene.
 5. **Node interaction** — Click/hover to view node content. Basic HUD overlay.
